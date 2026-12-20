@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#120c08">
+  <title>UISGE (우스게) — 개인정보처리방침 | Privacy Policy</title>
+  <meta name="description" content="UISGE (우스게) 공식 개인정보처리방침 — 데이터 수집 없음(Data Not Collected). 모든 데이터는 기기 내 로컬 SQLite에만 저장됩니다.">
+  <meta property="og:title" content="UISGE (우스게) — Privacy Policy">
+  <meta property="og:description" content="Official Privacy Policy for UISGE (우스게), a personal whisky collection &amp; digital home bar app. Data Not Collected.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a110b'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23d8b574' stroke-width='2.5'/%3E%3Cpath d='M23 20v16c0 5 4 8.5 9 8.5s9-3.5 9-8.5V20' fill='none' stroke='%23e9cd96' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --walnut-950: #100a06;
+      --walnut-900: #1a110b;
+      --walnut-800: #24170f;
+      --walnut-700: #322116;
+      --gold: #d8b574;
+      --gold-soft: #e9cd96;
+      --gold-bright: #f7e4b8;
+      --text: #f2e8d8;
+      --muted: #c8b69d;
+      --line: rgba(216, 181, 116, 0.26);
+      --line-strong: rgba(216, 181, 116, 0.5);
+      --card: rgba(36, 23, 15, 0.82);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      line-break: strict;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      background:
+        radial-gradient(1100px 560px at 50% -140px, rgba(216, 181, 116, 0.18), transparent 62%),
+        radial-gradient(900px 700px at 108% 22%, rgba(126, 74, 36, 0.20), transparent 60%),
+        radial-gradient(800px 640px at -8% 78%, rgba(94, 56, 29, 0.20), transparent 62%),
+        linear-gradient(180deg, var(--walnut-950) 0%, var(--walnut-900) 46%, #130c07 100%);
+      background-attachment: fixed;
+    }
+
+    /* Subtle oak-grain rings */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.5;
+      background-image: repeating-radial-gradient(
+        circle at 50% -120px,
+        rgba(216, 181, 116, 0.035) 0px,
+        rgba(216, 181, 116, 0.035) 1px,
+        transparent 1px,
+        transparent 46px
+      );
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 64px 22px 56px;
+    }
+
+    /* ───────── Hero ───────── */
+    .hero {
+      text-align: center;
+      padding: 18px 0 38px;
+    }
+
+    .emblem {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      background: radial-gradient(circle at 32% 26%, rgba(247, 228, 184, 0.22), rgba(36, 23, 15, 0.9) 66%);
+      box-shadow: 0 0 0 6px rgba(216, 181, 116, 0.06), 0 14px 34px rgba(0, 0, 0, 0.45);
+    }
+
+    .emblem svg { width: 38px; height: 38px; display: block; }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      font-size: clamp(38px, 7vw, 58px);
+      letter-spacing: 0.14em;
+      line-height: 1.1;
+      color: var(--gold-bright);
+      text-shadow: 0 2px 24px rgba(216, 181, 116, 0.25);
+    }
+
+    .hero .korean-name {
+      margin: 8px 0 0;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.32em;
+      color: var(--gold-soft);
+    }
+
+    .hero .tagline {
+      margin: 16px auto 0;
+      max-width: 34em;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 12px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(26, 17, 11, 0.72);
+      color: var(--gold-soft);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .pill .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(216, 181, 116, 0.9);
+    }
+
+    /* ───────── Summary cards ───────── */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .highlight {
+      padding: 22px 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(50, 33, 22, 0.78), rgba(26, 17, 11, 0.86));
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(247, 228, 184, 0.08);
+    }
+
+    .highlight .label {
+      margin: 0 0 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .highlight strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gold-bright);
+      line-height: 1.4;
+    }
+
+    .highlight span {
+      display: block;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* ───────── Policy card ───────── */
+    .policy {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(36, 23, 15, 0.92), rgba(22, 14, 9, 0.94));
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(247, 228, 184, 0.08);
+      overflow: hidden;
+    }
+
+    .policy-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      padding: 26px 32px 22px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, rgba(216, 181, 116, 0.10), transparent 70%);
+    }
+
+    .policy-header h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--gold-bright);
+    }
+
+    .policy-header .effective {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .policy-body { padding: 10px 32px 18px; }
+
+    section.article {
+      padding: 26px 0;
+      border-bottom: 1px solid rgba(216, 181, 116, 0.12);
+    }
+
+    section.article:last-child { border-bottom: 0; }
+
+    .article-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .article-head .num {
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      opacity: 0.9;
+      flex: none;
+    }
+
+    .article-head h3 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--gold-bright);
+      line-height: 1.5;
+    }
+
+    .article p {
+      margin: 0 0 10px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .article p:last-child { margin-bottom: 0; }
+
+    .article ul {
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .article li {
+      position: relative;
+      padding-left: 18px;
+      margin: 8px 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .article li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0.72em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 8px rgba(216, 181, 116, 0.6);
+    }
+
+    .callout {
+      margin: 14px 0 2px;
+      padding: 16px 18px;
+      border: 1px solid var(--line-strong);
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      background: linear-gradient(90deg, rgba(216, 181, 116, 0.12), rgba(216, 181, 116, 0.04));
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15.5px;
+      color: var(--gold-bright);
+    }
+
+    .callout span {
+      display: block;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .perm-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 10px;
+      margin: 10px 0 12px;
+    }
+
+    .perm {
+      padding: 6px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(26, 17, 11, 0.8);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-soft);
+    }
+
+    a {
+      color: var(--gold-soft);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(233, 205, 150, 0.45);
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--gold-bright);
+      border-color: var(--gold-bright);
+      outline: none;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 14px;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(16, 10, 6, 0.55);
+    }
+
+    .contact-box .who {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .contact-box .mail {
+      font-size: 15.5px;
+      font-weight: 600;
+    }
+
+    /* ───────── English summary ───────── */
+    .english {
+      margin-top: 34px;
+      padding: 30px 32px 32px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(30, 20, 13, 0.9), rgba(20, 13, 8, 0.94));
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(247, 228, 184, 0.07);
+    }
+
+    .english .divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .english .divider::before,
+    .english .divider::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+    }
+
+    .english .divider span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    .english h2 {
+      margin: 0 0 4px;
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold-bright);
+    }
+
+    .english .sub {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .english h3 {
+      margin: 18px 0 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+
+    .english p {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+
+    .english ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+    }
+
+    .english li {
+      margin: 6px 0;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .english li::marker { color: var(--gold); }
+
+    /* ───────── Footer ───────── */
+    footer {
+      margin-top: 34px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    footer .brand {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--gold-soft);
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 14px;
+      letter-spacing: 0.22em;
+    }
+
+    footer .sep { margin: 0 8px; opacity: 0.55; }
+
+    /* ───────── Responsive ───────── */
+    @media (max-width: 700px) {
+      .page { padding: 44px 16px 40px; }
+      .hero { padding-bottom: 28px; }
+      .highlights { grid-template-columns: 1fr; gap: 10px; margin-bottom: 24px; }
+      .highlight { padding: 18px 18px; }
+      .policy-header { padding: 22px 22px 18px; }
+      .policy-body { padding: 4px 22px 12px; }
+      section.article { padding: 22px 0; }
+      .english { padding: 24px 22px 26px; margin-top: 24px; }
+      .contact-box { padding: 14px 15px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <header class="hero">
+      <div class="emblem" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="21" stroke="#d8b574" stroke-width="1.4" opacity="0.85"/>
+          <path d="M15.5 12.5v15.2c0 5.2 3.8 8.8 8.5 8.8s8.5-3.6 8.5-8.8V12.5" stroke="#f7e4b8" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M18.3 26.2c1.7.8 3.5 1.2 5.7 1.2s4.1-.4 5.7-1.2" stroke="#d8b574" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="24" cy="31.5" r="1.4" fill="#e9cd96"/>
+        </svg>
+      </div>
+      <p class="eyebrow">Privacy Policy · 개인정보처리방침</p>
+      <h1>UISGE</h1>
+      <p class="korean-name">우스게</p>
+      <p class="tagline">개인 위스키 컬렉션 &amp; 디지털 홈바 앱<br>Personal Whisky Collection &amp; Digital Home Bar App</p>
+      <div class="meta-row">
+        <span class="pill"><span class="dot" aria-hidden="true"></span>Data Not Collected</span>
+        <span class="pill"><span class="dot" aria-hidden="true"></span>On-Device Only · SQLite</span>
+        <span class="pill"><span class="dot" aria-hidden="true"></span>Effective 2026-12-21</span>
+      </div>
+    </header>
+
+    <div class="highlights" aria-label="핵심 요약">
+      <div class="highlight">
+        <p class="label">01 · Collection</p>
+        <strong>데이터 수집 없음</strong>
+        <span>개인정보·분석 데이터·병 기록을 수집하거나 외부로 전송하지 않습니다.</span>
+      </div>
+      <div class="highlight">
+        <p class="label">02 · Storage</p>
+        <strong>기기 내 로컬 저장</strong>
+        <span>병 정보, 노트, 사진은 이용자 기기의 SQLite에만 보관됩니다.</span>
+      </div>
+      <div class="highlight">
+        <p class="label">03 · Control</p>
+        <strong>언제든 전체 삭제</strong>
+        <span>백업 내보내기/가져오기와 전체 데이터 초기화를 언제든 실행할 수 있습니다.</span>
+      </div>
+    </div>
+
+    <main class="policy">
+      <div class="policy-header">
+        <h2>개인정보처리방침</h2>
+        <span class="effective">시행일 · Effective Date : 2026년 12월 21일 (2026-12-21)</span>
+      </div>
+
+      <div class="policy-body">
+
+        <section class="article" id="overview">
+          <div class="article-head">
+            <span class="num">01</span>
+            <h3>개요</h3>
+          </div>
+          <p>UISGE(우스게)는 개인이 소장한 위스키 병을 기록하고 가상 홈바로 관리하는 iOS 앱입니다. 본 개인정보처리방침은 UISGE가 이용자의 정보를 어떻게 취급하는지 설명합니다.</p>
+          <p>UISGE는 이용자의 프라이버시를 가장 중요한 가치로 여기며, 앱을 이용하는 과정에서 개인정보를 수집하지 않습니다.</p>
+        </section>
+
+        <section class="article" id="collection">
+          <div class="article-head">
+            <span class="num">02</span>
+            <h3>수집하는 개인정보 — 데이터 수집 없음 (Data Not Collected)</h3>
+          </div>
+          <div class="callout">
+            <strong>UISGE는 어떠한 개인정보도 수집하지 않습니다.</strong>
+            <span>No personal information, analytics, or bottle records are collected, transmitted to external servers, or shared with third parties.</span>
+          </div>
+          <ul>
+            <li>이름, 이메일, 전화번호 등 개인을 식별할 수 있는 정보를 수집하지 않습니다.</li>
+            <li>이용 통계·분석 데이터를 수집하지 않으며, 이용자의 병 기록을 외부 서버로 전송하지 않습니다.</li>
+            <li>수집한 정보가 없으므로 제3자에게 판매·공유·제공하지 않습니다.</li>
+            <li>병 정보, 테이스팅 노트, 사진 등 앱에서 생성된 모든 데이터는 이용자 기기 내의 로컬 SQLite 데이터베이스에만 저장됩니다.</li>
+          </ul>
+        </section>
+
+        <section class="article" id="permissions">
+          <div class="article-head">
+            <span class="num">03</span>
+            <h3>기기 권한 사용</h3>
+          </div>
+          <p>UISGE는 아래 권한을 이용자가 해당 기능을 직접 선택할 때에만 요청하며, 안내된 목적 외에는 사용하지 않습니다.</p>
+          <div class="perm-row" aria-label="요청 권한">
+            <span class="perm">사진 보관함 · Photo Library</span>
+            <span class="perm">카메라 · Camera</span>
+          </div>
+          <ul>
+            <li><strong>사진 보관함(Photo Library)</strong> : 병 또는 라벨 사진을 첨부하거나, 컬렉션 포스터 및 PDF 카탈로그를 저장·공유할 때 사용합니다.</li>
+            <li><strong>카메라(Camera)</strong> : 병 또는 라벨 사진을 촬영해 첨부할 때 사용합니다.</li>
+            <li>권한은 iOS 기기 설정에서 언제든지 변경하거나 철회할 수 있습니다.</li>
+            <li>권한을 통해 선택한 사진은 기기 내에만 저장되며 외부 서버로 전송되지 않습니다.</li>
+          </ul>
+        </section>
+
+        <section class="article" id="backup">
+          <div class="article-head">
+            <span class="num">04</span>
+            <h3>데이터 백업 및 삭제</h3>
+          </div>
+          <ul>
+            <li>이용자는 언제든지 앱에서 백업을 수동으로 내보내거나 가져올 수 있습니다. 백업 파일은 이용자가 선택한 위치에 저장·관리합니다.</li>
+            <li>앱 내 <strong>설정 &gt; 전체 데이터 초기화 (Reset All Data)</strong> 를 실행하여 기기에 저장된 모든 데이터를 즉시 영구적으로 삭제할 수 있습니다.</li>
+            <li>앱을 삭제하면 기기에 저장된 모든 데이터가 함께 삭제됩니다.</li>
+            <li>UISGE는 외부 서버에 데이터를 보관하지 않으므로, 전체 데이터 초기화 또는 앱 삭제 이후에는 삭제된 데이터를 복구할 수 없습니다.</li>
+          </ul>
+        </section>
+
+        <section class="article" id="third-party">
+          <div class="article-head">
+            <span class="num">05</span>
+            <h3>제3자 제공 및 외부 서비스</h3>
+          </div>
+          <p>UISGE는 개인정보를 수집하지 않으며, 이용 데이터를 제3자에게 제공하거나 외부 분석 서비스로 전송하지 않습니다.</p>
+        </section>
+
+        <section class="article" id="contact">
+          <div class="article-head">
+            <span class="num">06</span>
+            <h3>문의 및 방침 변경</h3>
+          </div>
+          <p>본 개인정보처리방침 또는 UISGE의 개인정보 처리에 관한 문의는 아래 이메일로 보내 주시면 성실히 답변드리겠습니다.</p>
+          <div class="contact-box">
+            <span class="who">UISGE 개인정보 문의 · Privacy Contact</span>
+            <a class="mail" href="mailto:fiy1863@gmail.com">fiy1863@gmail.com</a>
+          </div>
+          <p style="margin-top: 16px;">본 방침이 변경되는 경우 이 페이지에 변경 내용과 시행일을 게시하며, 변경된 방침은 게시한 시점 또는 명시한 시행일부터 적용됩니다.</p>
+        </section>
+
+      </div>
+    </main>
+
+    <section class="english" lang="en" aria-labelledby="english-title">
+      <div class="divider"><span>English Summary</span></div>
+      <h2 id="english-title">UISGE — Privacy Policy</h2>
+      <p class="sub">Personal Whisky Collection &amp; Digital Home Bar App · Effective Date: December 21, 2026</p>
+
+      <h3>Overview</h3>
+      <p>UISGE is a personal whisky collection and digital home bar app for iOS. This Privacy Policy explains how UISGE handles your information. UISGE is built to respect your privacy and does not collect personal information while you use the app.</p>
+
+      <h3>Data Collection — Data Not Collected</h3>
+      <p>UISGE does not collect any personal information, analytics data, or bottle records, and does not transmit them to external servers or share them with third parties. All data you create — bottle entries, tasting notes, and photos — is stored strictly locally on your device in a local SQLite database.</p>
+
+      <h3>Permissions</h3>
+      <p>Photo Library and Camera permissions are used solely when you choose to attach bottle or label photos, or to save and share collection posters and PDF catalogs. You can change or revoke these permissions at any time in iOS Settings. Photos you select are stored only on your device and are never transmitted to external servers.</p>
+
+      <h3>Backup &amp; Deletion</h3>
+      <ul>
+        <li>You can manually export and import backups at any time; backup files are stored and managed at the location you choose.</li>
+        <li>You can permanently erase all data at any time via <strong>Settings &gt; 전체 데이터 초기화 (Reset All Data)</strong>.</li>
+        <li>Deleting the app also deletes all data stored on your device.</li>
+        <li>UISGE keeps no data on external servers, so erased data cannot be recovered.</li>
+      </ul>
+
+      <h3>Third Parties</h3>
+      <p>UISGE does not collect personal information and does not provide your data to third parties or send it to external analytics services.</p>
+
+      <h3>Contact &amp; Changes</h3>
+      <p>Questions about this Privacy Policy or UISGE's handling of information may be sent to <a href="mailto:fiy1863@gmail.com">fiy1863@gmail.com</a>. Any changes to this policy will be posted on this page with their effective date.</p>
+    </section>
+
+    <footer>
+      <span class="brand">UISGE · 우스게</span>
+      © 2026 UISGE<span class="sep">·</span>Privacy Policy<span class="sep">·</span>Effective December 21, 2026
+    </footer>
+
+  </div>
+</body>
+</html>
